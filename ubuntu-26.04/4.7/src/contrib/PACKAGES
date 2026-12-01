@@ -1270,24 +1270,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: xfun
-Version: 0.62
-Depends: R (>= 3.2.0), R (>= 4.7), R (< 4.7.99)
-Imports: grDevices, stats, tools
-Suggests: testit, parallel, codetools, methods, rstudioapi, tinytex (>= 0.30), mime, litedown (>= 0.6), knitr (>= 1.50), remotes, pak, curl, xml2, jsonlite, magick, yaml, data.table, qs2
-License: MIT + file LICENSE
-File: xfun_0.62_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/xfun/releases/download/0.62/xfun_0.62_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 13:23:43 UTC; unix
-Filesize: 695856
-SHA256: a49e4ab0f615a88312619c1dfe5082d15a2740b24dbae2794339ed67a6d01e8c
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: xml2
 Version: 1.6.0
 Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
@@ -1465,22 +1447,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 LinkingTo: cpp11 (>= 0.5.2), tzdb (>= 0.5.0)
-
-Package: conflicted
-Version: 1.2.0
-Depends: R (>= 3.2), R (>= 4.7), R (< 4.7.99)
-Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
-Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
-License: MIT + file LICENSE
-File: conflicted_1.2.0_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/conflicted/releases/download/1.2.0/conflicted_1.2.0_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.7.0; ; 2026-10-19 13:30:14 UTC; unix
-Filesize: 59620
-SHA256: b9efbb8ceca041360b977d492e91de7c703d5fb6275d78005f284673cd21dc5f
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
 Package: data.table
 Version: 1.18.6.1
@@ -2347,22 +2313,6 @@ DownloadURL: https://github.com/cran/cellranger/releases/download/1.1.0/cellrang
 Built: R 4.7.0; ; 2026-10-19 13:38:46 UTC; unix
 Filesize: 108560
 SHA256: 600f21846182d9f03d1ebddc89ad7df7beeb40835bcd41341c3cd9fe26b6e038
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
-Package: DBI
-Version: 1.3.0
-Depends: methods, R (>= 3.0.0), R (>= 4.7), R (< 4.7.99)
-Suggests: arrow, blob, callr, covr, DBItest (>= 1.8.2), dbplyr, downlit, dplyr, glue, hms, knitr, magrittr, nanoarrow (>= 0.3.0.1), otel, otelsdk, RMariaDB, rmarkdown, rprojroot, RSQLite (>= 1.1-2),
-        testthat (>= 3.0.0), vctrs, xml2
-License: LGPL (>= 2.1)
-File: DBI_1.3.0_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/DBI/releases/download/1.3.0/DBI_1.3.0_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.7.0; ; 2026-10-19 13:25:17 UTC; unix
-Filesize: 944929
-SHA256: 3605c1071f1957fab1f2f05edcb96a48498e538aeca5e799846e24438b4393ed
 RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
@@ -5047,3 +4997,52 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 LinkingTo: cpp11 (>= 0.4.0)
+
+Package: xfun
+Version: 0.63
+Depends: R (>= 3.2.0), R (>= 4.7), R (< 4.7.99)
+Suggests: testit (>= 1.3), parallel, codetools, methods, rstudioapi, tinytex (>= 0.30), mime, litedown (>= 0.6), knitr (>= 1.50), remotes, pak, curl, xml2, jsonlite, magick, yaml, data.table, qs2
+License: MIT + file LICENSE
+File: xfun_0.63_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/xfun/releases/download/0.63/xfun_0.63_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-01 07:45:44 UTC; unix
+Filesize: 711381
+SHA256: c68a13798d7f39c86ce5e486eb8230f0ef5953a3205cce24f5e783cc4d850ccb
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: conflicted
+Version: 1.2.1
+Depends: R (>= 3.6), R (>= 4.7), R (< 4.7.99)
+Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
+Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
+License: MIT + file LICENSE
+File: conflicted_1.2.1_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/conflicted/releases/download/1.2.1/conflicted_1.2.1_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.7.0; ; 2026-12-01 07:45:44 UTC; unix
+Filesize: 62899
+SHA256: c3b69e1e814441b13f944fd6a8f560954410f8e73752d59bd20ef3d65a536f76
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: DBI
+Version: 1.4.0
+Depends: methods, R (>= 3.0.0), R (>= 4.7), R (< 4.7.99)
+Suggests: arrow, blob, callr, covr, DBItest (>= 1.9.0), dbplyr, downlit, dplyr, glue, hms, knitr, magrittr, nanoarrow (>= 0.3.0.1), otel, otelsdk, RMariaDB, rmarkdown, rprojroot, RSQLite (>= 1.1-2),
+        testthat (>= 3.0.0), vctrs, xml2
+License: LGPL (>= 2.1)
+File: DBI_1.4.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/DBI/releases/download/1.4.0/DBI_1.4.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.7.0; ; 2026-12-01 07:45:44 UTC; unix
+Filesize: 955062
+SHA256: 123bb52e82de0478ec1a82f8e1f490f37d7a5ecd25b9b856cbeba3ef91eb7b9e
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
