@@ -326,22 +326,6 @@ Imports: utils
 SystemRequirements: xclip (https://github.com/astrand/xclip) or xsel (http://www.vergenet.net/~conrad/software/xsel/) for accessing the X11 clipboard, or wl-clipboard
         (https://github.com/bugaevc/wl-clipboard) for systems using Wayland.
 
-Package: conflicted
-Version: 1.2.0
-Depends: R (>= 3.2), R (>= 4.5), R (< 4.5.99)
-Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
-License: MIT + file LICENSE
-File: conflicted_1.2.0_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/conflicted/releases/download/1.2.0/conflicted_1.2.0_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.5.2; ; 2026-10-19 14:25:50 UTC; unix
-Filesize: 55320
-SHA256: aa89c89c94884380e8386cb1eb4abbafca431298af58a911d22fee86434af5a8
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
-
 Package: cpp11
 Version: 0.5.5
 Depends: R (>= 4.0.0), R (>= 4.5), R (< 4.5.99)
@@ -1998,3 +1982,19 @@ RVersion: 4.5
 Platform: s390x-ibm-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: conflicted
+Version: 1.2.1
+Depends: R (>= 3.6), R (>= 4.5), R (< 4.5.99)
+Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
+License: MIT + file LICENSE
+File: conflicted_1.2.1_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/conflicted/releases/download/1.2.1/conflicted_1.2.1_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.5.2; ; 2026-12-02 13:18:54 UTC; unix
+Filesize: 58598
+SHA256: 37076b9305b2a52d42328f26ec3e3a04fdf1122c5547aadd77915f556603da0a
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
