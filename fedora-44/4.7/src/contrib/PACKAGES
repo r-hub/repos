@@ -850,22 +850,6 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 LinkingTo: cpp11 (>= 0.5.2), tzdb (>= 0.5.0)
 
-Package: conflicted
-Version: 1.2.0
-Depends: R (>= 3.2), R (>= 4.7), R (< 4.7.99)
-Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
-Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
-License: MIT + file LICENSE
-File: conflicted_1.2.0_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/conflicted/releases/download/1.2.0/conflicted_1.2.0_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-Built: R 4.7.0; ; 2026-03-30 18:21:19 UTC; unix
-Filesize: 62783
-SHA256: a1a694d5772cd6b9121c2f314a1e2e97c609840e40a20aa629aa5fbd8e3ae35b
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: diagram
 Version: 1.6.5
 Depends: R (>= 2.01), shape, R (>= 4.7), R (< 4.7.99)
@@ -4190,25 +4174,6 @@ Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: roxygen2
-Version: 8.1.1
-Depends: R (>= 4.1), R (>= 4.7), R (< 4.7.99)
-Imports: brew, cli (>= 3.3.0), commonmark, desc (>= 1.2.0), knitr, lifecycle, methods, pkgload (>= 1.5.2), R6 (>= 2.1.2), rdtools (>= 0.1.0), rlang (>= 1.1.0), stats, utils, withr, xml2
-Suggests: covr, R.methodsS3, S7, R.oo, rmarkdown (>= 2.16), testthat (>= 3.1.2), yaml
-License: MIT + file LICENSE
-File: roxygen2_8.1.1_b4_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/roxygen2/releases/download/8.1.1/roxygen2_8.1.1_b4_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-09 14:27:51 UTC; unix
-Filesize: 906575
-SHA256: 4d67c1d99f8c9a7b4ed607e0a96e040259432197b7eefbd5209c07563eedfc51
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-LinkingTo: cpp11
-
 Package: globals
 Version: 0.20.0
 Depends: R (>= 3.1.2), R (>= 4.7), R (< 4.7.99)
@@ -5120,3 +5085,38 @@ RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: conflicted
+Version: 1.2.1
+Depends: R (>= 3.6), R (>= 4.7), R (< 4.7.99)
+Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
+Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
+License: MIT + file LICENSE
+File: conflicted_1.2.1_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/conflicted/releases/download/1.2.1/conflicted_1.2.1_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+Built: R 4.7.0; ; 2026-12-02 04:44:59 UTC; unix
+Filesize: 66185
+SHA256: d517a48118f3088d3dda383d35675d0e938024eb447d1e298a533530b523bfd8
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: roxygen2
+Version: 8.1.2
+Depends: R (>= 4.1), R (>= 4.7), R (< 4.7.99)
+Imports: brew, cli (>= 3.3.0), commonmark, desc (>= 1.2.0), knitr, lifecycle, methods, pkgload (>= 1.5.2), R6 (>= 2.1.2), rdtools (>= 0.1.0), rlang (>= 1.1.0), stats, utils, withr, xml2
+Suggests: covr, R.methodsS3, R.oo, rmarkdown (>= 2.16), S7, testthat (>= 3.1.2), yaml
+License: MIT + file LICENSE
+File: roxygen2_8.1.2_b5_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/roxygen2/releases/download/8.1.2/roxygen2_8.1.2_b5_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-02 04:45:02 UTC; unix
+Filesize: 907638
+SHA256: 0144bf14af3986a372da18395ab577dde4a71ebf7e63c6bc0060c4bb2c37ca69
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+LinkingTo: cpp11
