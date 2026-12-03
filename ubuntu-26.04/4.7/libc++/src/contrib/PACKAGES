@@ -2349,26 +2349,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: haven
-Version: 2.5.5
-Depends: R (>= 3.6), R (>= 4.7), R (< 4.7.99)
-Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, readr (>= 0.1.0), rlang (>= 0.4.0), tibble, tidyselect, vctrs (>= 0.3.0)
-Suggests: covr, crayon, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>= 3.0.0), utf8
-License: MIT + file LICENSE
-File: haven_2.5.5_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-DownloadURL: https://github.com/cran/haven/releases/download/2.5.5/haven_2.5.5_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 22:02:15 UTC; unix
-Filesize: 407310
-SHA256: 2300d4a5375ff3458ed4526b1e880ccd91f78291695a2c20ad386d48e91c1749
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
-LinkingTo: cpp11
-
 Package: hms
 Version: 1.1.4
 Depends: R (>= 4.7), R (< 4.7.99)
@@ -4091,24 +4071,6 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: Quarto command line tools (https://github.com/quarto-dev/quarto-cli).
 
-Package: ggplot2
-Version: 4.0.4
-Depends: R (>= 4.1), R (>= 4.7), R (< 4.7.99)
-Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (> 1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs (>= 0.6.0), withr (>= 2.5.0)
-Suggests: broom, covr, dplyr, ggplot2movies, hexbin, Hmisc, hms, knitr, mapproj, maps, MASS, mgcv, multcomp, munsell, nlme, profvis, quantreg, quarto, ragg (>= 1.2.6), RColorBrewer, roxygen2, rpart,
-        sf (>= 0.7-3), svglite (>= 2.1.2), testthat (>= 3.1.5), tibble, vdiffr (>= 1.0.6), xml2
-License: MIT + file LICENSE
-File: ggplot2_4.0.4_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-DownloadURL: https://github.com/cran/ggplot2/releases/download/4.0.4/ggplot2_4.0.4_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-Built: R 4.7.0; ; 2026-11-14 21:41:23 UTC; unix
-Filesize: 8567745
-SHA256: 82fd6c48ee89beadce758eb43f16631b3973ec5fc59778c6897f1e26d6517f89
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Enhances: sp
-
 Package: caret
 Version: 7.1-0
 Depends: ggplot2, lattice (>= 0.20), R (>= 4.1), R (>= 4.7), R (< 4.7.99)
@@ -4200,25 +4162,6 @@ RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
-Package: watcher
-Version: 0.2.2
-Depends: R (>= 3.5), R (>= 4.7), R (< 4.7.99)
-Imports: later, R6, rlang
-Suggests: testthat (>= 3.0.0)
-License: MIT + file LICENSE
-File: watcher_0.2.2_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-DownloadURL: https://github.com/cran/watcher/releases/download/0.2.2/watcher_0.2.2_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-11-20 23:21:30 UTC; unix
-Filesize: 155829
-SHA256: 39421d6060f22f6f85b358ee7523060e4cb89022e13ffd18a215b24e54e1ba47
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: 'libfswatch' (optional, bundled copy compiled otherwise)
 
 Package: magick
 Version: 2.9.1
@@ -4317,26 +4260,6 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: C++20; for AWS S3 support on Linux, libcurl and openssl, and libxml2 for Azure (optional); cmake >= 3.26 (build-time only, and only for full source build)
 LinkingTo: cpp11 (>= 0.4.2)
-
-Package: systemfonts
-Version: 1.3.4
-Depends: R (>= 3.2.0), R (>= 4.7), R (< 4.7.99)
-Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
-Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown, svglite, testthat (>= 3.2.0)
-License: MIT + file LICENSE
-File: systemfonts_1.3.4_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-DownloadURL: https://github.com/cran/systemfonts/releases/download/1.3.4/systemfonts_1.3.4_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-11-21 22:21:53 UTC; unix
-Filesize: 809081
-SHA256: 6e1a19df1864accaa35233c2287a48a923ed34956069dc44f1e5f0ed4330bc2d
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: fontconfig, freetype2
-LinkingTo: cpp11 (>= 0.2.1)
 
 Package: curl
 Version: 8.2.0
@@ -4544,3 +4467,80 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 LinkingTo: cpp11
+
+Package: haven
+Version: 2.6.0
+Depends: R (>= 3.6), R (>= 4.7), R (< 4.7.99)
+Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, rlang (>= 1.2.0), S7 (>= 1.0.0), tibble, tidyselect, vctrs (>= 0.3.0)
+Suggests: covr, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>= 3.0.0), utf8
+License: MIT + file LICENSE
+File: haven_2.6.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+DownloadURL: https://github.com/cran/haven/releases/download/2.6.0/haven_2.6.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-03 19:05:03 UTC; unix
+Filesize: 517432
+SHA256: 92439356c997568ca90bf1ea19205b13dc04a1bad1a194670c4900faa44f0cb1
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
+LinkingTo: cli, cpp11
+
+Package: ggplot2
+Version: 4.0.5
+Depends: R (>= 4.1), R (>= 4.7), R (< 4.7.99)
+Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (> 1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs (>= 0.6.0), withr (>= 2.5.0)
+Suggests: broom, covr, dplyr, ggplot2movies, hexbin, Hmisc, hms, knitr, mapproj, maps, MASS, mgcv, multcomp, munsell, nlme, profvis, quantreg, quarto, ragg (>= 1.2.6), RColorBrewer, roxygen2, rpart,
+        sf (>= 0.7-3), svglite (>= 2.1.2), testthat (>= 3.1.5), tibble, vdiffr (>= 1.0.6), xml2
+License: MIT + file LICENSE
+File: ggplot2_4.0.5_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+DownloadURL: https://github.com/cran/ggplot2/releases/download/4.0.5/ggplot2_4.0.5_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+Built: R 4.7.0; ; 2026-12-03 19:05:08 UTC; unix
+Filesize: 8370729
+SHA256: 1b77e6db003e00e37de40d150464d01526c7045deb9f4b81286fe16c6767c721
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Enhances: sp
+
+Package: watcher
+Version: 0.2.3
+Depends: R (>= 3.5), R (>= 4.7), R (< 4.7.99)
+Imports: later, R6, rlang
+Suggests: testthat (>= 3.0.0)
+License: MIT + file LICENSE
+File: watcher_0.2.3_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+DownloadURL: https://github.com/cran/watcher/releases/download/0.2.3/watcher_0.2.3_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-03 19:05:07 UTC; unix
+Filesize: 155861
+SHA256: 91c4112f0149f26a1aae5ad7151dd452d4f383a5616ee7888cccdc6c57a1c1e4
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: 'libfswatch' (optional, bundled copy compiled otherwise)
+
+Package: systemfonts
+Version: 1.3.5
+Depends: R (>= 3.2.0), R (>= 4.7), R (< 4.7.99)
+Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
+Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown, svglite, testthat (>= 3.2.0)
+License: MIT + file LICENSE
+File: systemfonts_1.3.5_b4_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+DownloadURL: https://github.com/cran/systemfonts/releases/download/1.3.5/systemfonts_1.3.5_b4_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04-libc++.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-03 19:05:32 UTC; unix
+Filesize: 833477
+SHA256: 41a63a65ca591a5af22f7f1c4caa6d8caa67850228d2b3358e2faa174156951a
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04-libc++
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: fontconfig, freetype2
+LinkingTo: cpp11 (>= 0.2.1)
