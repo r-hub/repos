@@ -578,26 +578,6 @@ GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: cli, glue, grid, lifecycle, rlang (>= 1.1.0), stats
 
-Package: haven
-Version: 2.5.5
-Depends: R (>= 3.6), R (>= 4.5), R (< 4.5.99)
-Suggests: covr, crayon, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>= 3.0.0), utf8
-License: MIT + file LICENSE
-File: haven_2.5.5_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/haven/releases/download/2.5.5/haven_2.5.5_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-10-19 15:05:10 UTC; unix
-Filesize: 1552181
-SHA256: a64d2b62f290d342c0abf55d52f594e1b94aef7d710b3d0e7bbe8d75387a87dd
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, readr (>= 0.1.0), rlang (>= 0.4.0), tibble, tidyselect, vctrs (>= 0.3.0)
-SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
-LinkingTo: cpp11
-
 Package: highr
 Version: 0.12
 Depends: R (>= 3.3.0), R (>= 4.5), R (< 4.5.99)
@@ -1769,24 +1749,6 @@ GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: crayon (>= 1.3.2), tools, methods, utils, stats
 
-Package: ggplot2
-Version: 4.0.4
-Depends: R (>= 4.1), R (>= 4.5), R (< 4.5.99)
-Suggests: broom, covr, dplyr, ggplot2movies, hexbin, Hmisc, hms, knitr, mapproj, maps, MASS, mgcv, multcomp, munsell, nlme, profvis, quantreg, quarto, ragg (>= 1.2.6), RColorBrewer, roxygen2, rpart,
-        sf (>= 0.7-3), svglite (>= 2.1.2), testthat (>= 3.1.5), tibble, vdiffr (>= 1.0.6), xml2
-License: MIT + file LICENSE
-File: ggplot2_4.0.4_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/ggplot2/releases/download/4.0.4/ggplot2_4.0.4_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.5.2; ; 2026-11-14 20:08:06 UTC; unix
-Filesize: 8559160
-SHA256: fda82a2e97c540762daafcc7a82eca914323b9e0e468cbcffb0c91a023ede374
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (> 1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs (>= 0.6.0), withr (>= 2.5.0)
-Enhances: sp
-
 Package: openssl
 Version: 2.6.0
 Depends: R (>= 4.5), R (< 4.5.99)
@@ -1880,26 +1842,6 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: lifecycle, stats, stringi, systemfonts (>= 1.3.3), utils
 SystemRequirements: freetype2, harfbuzz, fribidi
 LinkingTo: cpp11 (>= 0.2.1), systemfonts (>= 1.3.3)
-
-Package: systemfonts
-Version: 1.3.4
-Depends: R (>= 3.2.0), R (>= 4.5), R (< 4.5.99)
-Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown, svglite, testthat (>= 3.2.0)
-License: MIT + file LICENSE
-File: systemfonts_1.3.4_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/systemfonts/releases/download/1.3.4/systemfonts_1.3.4_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-11-21 21:03:50 UTC; unix
-Filesize: 3444664
-SHA256: ea8c8c01643614fe9b9cdca4e8af73b33b146e2b7538ec2d166dee45b34fdc4e
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
-SystemRequirements: fontconfig, freetype2
-LinkingTo: cpp11 (>= 0.2.1)
 
 Package: curl
 Version: 8.2.0
@@ -1998,3 +1940,61 @@ Platform: s390x-ibm-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
+
+Package: haven
+Version: 2.6.0
+Depends: R (>= 3.6), R (>= 4.5), R (< 4.5.99)
+Suggests: covr, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>= 3.0.0), utf8
+License: MIT + file LICENSE
+File: haven_2.6.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/haven/releases/download/2.6.0/haven_2.6.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-03 17:29:25 UTC; unix
+Filesize: 1658476
+SHA256: 3065e6fde6e0babd400c0be996eb30d56a47a38f4776380f68f4596418e82763
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, rlang (>= 1.2.0), S7 (>= 1.0.0), tibble, tidyselect, vctrs (>= 0.3.0)
+SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
+LinkingTo: cli, cpp11
+
+Package: ggplot2
+Version: 4.0.5
+Depends: R (>= 4.1), R (>= 4.5), R (< 4.5.99)
+Suggests: broom, covr, dplyr, ggplot2movies, hexbin, Hmisc, hms, knitr, mapproj, maps, MASS, mgcv, multcomp, munsell, nlme, profvis, quantreg, quarto, ragg (>= 1.2.6), RColorBrewer, roxygen2, rpart,
+        sf (>= 0.7-3), svglite (>= 2.1.2), testthat (>= 3.1.5), tibble, vdiffr (>= 1.0.6), xml2
+License: MIT + file LICENSE
+File: ggplot2_4.0.5_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/ggplot2/releases/download/4.0.5/ggplot2_4.0.5_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.5.2; ; 2026-12-03 17:29:29 UTC; unix
+Filesize: 8364593
+SHA256: 2916cf0d55ff5685a8132a25f7905a403c38c56720e5ee9575fea4a7849a5df2
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (> 1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs (>= 0.6.0), withr (>= 2.5.0)
+Enhances: sp
+
+Package: systemfonts
+Version: 1.3.5
+Depends: R (>= 3.2.0), R (>= 4.5), R (< 4.5.99)
+Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown, svglite, testthat (>= 3.2.0)
+License: MIT + file LICENSE
+File: systemfonts_1.3.5_b4_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/systemfonts/releases/download/1.3.5/systemfonts_1.3.5_b4_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-03 17:29:35 UTC; unix
+Filesize: 3469334
+SHA256: 76e79787d33d2845a88df326cfb16849918574db3f6a1c84821e6e6afc340717
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
+SystemRequirements: fontconfig, freetype2
+LinkingTo: cpp11 (>= 0.2.1)
