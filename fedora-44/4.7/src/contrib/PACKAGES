@@ -4413,22 +4413,6 @@ Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: future
-Version: 1.82.0
-Depends: R (>= 3.2.0), R (>= 4.7), R (< 4.7.99)
-Imports: globals (>= 0.18.0), listenv (>= 0.8.0), parallel, parallelly (>= 1.44.0), tools, utils
-Suggests: digest, methods, RhpcBLASctl, R.rsp, markdown
-License: Apache License (>= 2)
-File: future_1.82.0_b5_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/future/releases/download/1.82.0/future_1.82.0_b5_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-Built: R 4.7.0; ; 2026-11-02 17:16:24 UTC; unix
-Filesize: 1093447
-SHA256: 9395e9fb7715a9a71602048eaa4dbc285355d2d9e54ff42801f888e26af38606
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: StanHeaders
 Version: 2.39.1.1
 Depends: R (>= 3.4.0), R (>= 4.7), R (< 4.7.99)
@@ -4554,25 +4538,6 @@ Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: Hmisc
-Version: 5.3-1
-Depends: R (>= 4.2.0), R (>= 4.7), R (< 4.7.99)
-Imports: methods, ggplot2, cluster, rpart, nnet, foreign, gtable, grid, gridExtra, data.table, htmlTable (>= 1.11.0), viridisLite, htmltools, base64enc, colorspace, rmarkdown, knitr, Formula
-Suggests: survival, qreport, acepack, chron, rms, mice, rstudioapi, tables, plotly (>= 4.5.6), rlang, VGAM, leaps, pcaPP, digest, parallel, polspline, abind, kableExtra, rio, lattice, latticeExtra,
-        gt, sparkline, jsonlite, htmlwidgets, qs2, getPass, keyring, safer, htm2txt, boot
-License: GPL (>= 2)
-File: Hmisc_5.3-1_b4_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/Hmisc/releases/download/5.3-1/Hmisc_5.3-1_b4_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-11-16 17:13:10 UTC; unix
-Filesize: 4124684
-SHA256: d51b199ca6759bc404acb51bfeac2dff71c08c90089f0a79d1001cc1e5371d37
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: openssl
 Version: 2.6.0
 Depends: R (>= 4.7), R (< 4.7.99)
@@ -4605,24 +4570,6 @@ Arch: amd64
 Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-11-18 16:35:45 UTC; unix
 Filesize: 1418837
 SHA256: 7310d425ff585f8c42f36d6aed995d0d8282324d4aed3261b1f0ae7aad97c018
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
-Package: S7
-Version: 1.0.0
-Depends: R (>= 4.2.0), R (>= 4.7), R (< 4.7.99)
-Imports: methods, utils
-Suggests: bench, callr, covr, knitr, lifecycle, rmarkdown, testthat (>= 3.3.0), tibble, withr
-License: MIT + file LICENSE
-File: S7_1.0.0_b3_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/S7/releases/download/1.0.0/S7_1.0.0_b3_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-11-19 16:40:29 UTC; unix
-Filesize: 594284
-SHA256: ffed404eb357453f52335254753a90c3a7b87f75d11336419bf5cb4907448b3d
 RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
@@ -5120,3 +5067,56 @@ Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Enhances: sp
+
+Package: future
+Version: 1.83.0
+Depends: R (>= 3.2.0), R (>= 4.7), R (< 4.7.99)
+Imports: globals (>= 0.20.0), listenv (>= 1.1.0), parallel, parallelly (>= 1.48.0), tools, utils
+Suggests: digest, methods, RhpcBLASctl, R.rsp, markdown
+License: Apache License (>= 2)
+File: future_1.83.0_b6_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/future/releases/download/1.83.0/future_1.83.0_b6_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+Built: R 4.7.0; ; 2026-12-05 16:28:39 UTC; unix
+Filesize: 1121043
+SHA256: e1c380f4db0fd16112f591e5e9e82aa2bac918b40eba54aa548e676280c9f278
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: Hmisc
+Version: 5.3-2
+Depends: R (>= 4.2.0), R (>= 4.7), R (< 4.7.99)
+Imports: methods, ggplot2, cluster, rpart, nnet, foreign, gtable, grid, gridExtra, data.table, htmlTable (>= 1.11.0), viridisLite, htmltools, base64enc, colorspace, rmarkdown, knitr, Formula
+Suggests: survival, qreport, acepack, chron, rms, mice, rstudioapi, tables, plotly (>= 4.5.6), rlang, VGAM, leaps, pcaPP, digest, parallel, polspline, abind, kableExtra, rio, lattice, latticeExtra,
+        gt, sparkline, jsonlite, htmlwidgets, qs2, getPass, keyring, safer, htm2txt, boot
+License: GPL (>= 2)
+File: Hmisc_5.3-2_b5_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/Hmisc/releases/download/5.3-2/Hmisc_5.3-2_b5_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-05 16:28:45 UTC; unix
+Filesize: 4192944
+SHA256: 129c4df0ecb0f8532426e9f86095af7afee7bb54ca2d252f13eebdb936912d33
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: S7
+Version: 1.0.1
+Depends: R (>= 4.2.0), R (>= 4.7), R (< 4.7.99)
+Imports: methods, utils
+Suggests: bench, callr, covr, knitr, lifecycle, rmarkdown, testthat (>= 3.3.0), tibble, withr
+License: MIT + file LICENSE
+File: S7_1.0.1_b4_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/S7/releases/download/1.0.1/S7_1.0.1_b4_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-05 16:28:38 UTC; unix
+Filesize: 596180
+SHA256: b80d795afb15e22e0de73bc2e73a34854d63b78ffdfa2253c3ad368f6628ec91
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
