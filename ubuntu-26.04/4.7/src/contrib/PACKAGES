@@ -858,26 +858,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: ragg
-Version: 1.5.2
-Depends: R (>= 4.7), R (< 4.7.99)
-Imports: systemfonts (>= 1.0.3), textshaping (>= 0.3.0)
-Suggests: covr, graphics, grid, testthat (>= 3.0.0)
-License: MIT + file LICENSE
-File: ragg_1.5.2_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/ragg/releases/download/1.5.2/ragg_1.5.2_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 13:31:07 UTC; unix
-Filesize: 12894174
-SHA256: 2aaf244d24b6c27376b2cc9276fc4da4bbc050528f8f00ebbe2c834d06443457
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: freetype2, libpng, libtiff, libjpeg, libwebp, libwebpmux
-LinkingTo: systemfonts, textshaping
-
 Package: rappdirs
 Version: 0.3.4
 Depends: R (>= 4.1), R (>= 4.7), R (< 4.7.99)
@@ -5046,3 +5026,23 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: OpenSSL >= 1.0.2
+
+Package: ragg
+Version: 1.6.0
+Depends: R (>= 4.7), R (< 4.7.99)
+Imports: systemfonts (>= 1.3.3), textshaping (>= 1.0.5.9000)
+Suggests: covr, graphics, grid, testthat (>= 3.0.0)
+License: MIT + file LICENSE
+File: ragg_1.6.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/ragg/releases/download/1.6.0/ragg_1.6.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-10 06:55:12 UTC; unix
+Filesize: 14943721
+SHA256: 72f76c94ff70ab27b965e3fd0c2eb1fe05415f75b922d9b35e14cdb7acc0b203
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: freetype2, libpng, libtiff, libjpeg, libwebp, libwebpmux
+LinkingTo: systemfonts, textshaping
