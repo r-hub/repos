@@ -137,24 +137,6 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: utils
 Enhances: winch
 
-Package: vctrs
-Version: 0.7.3
-Depends: R (>= 4.0.0), R (>= 4.5), R (< 4.5.99)
-Suggests: bit64, covr, crayon, dplyr (>= 0.8.5), generics, knitr, pillar (>= 1.4.4), pkgdown (>= 2.0.1), rmarkdown, testthat (>= 3.0.0), tibble (>= 3.1.3), waldo (>= 0.2.0), withr, xml2, zeallot
-License: MIT + file LICENSE
-File: vctrs_0.7.3_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/vctrs/releases/download/0.7.3/vctrs_0.7.3_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-10-19 14:15:59 UTC; unix
-Filesize: 3264153
-SHA256: 9ce7ae175b891c29434479884de9cf646affa4bfe73a5dc04891a4069705f38a
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.1.7)
-
 Package: askpass
 Version: 1.2.1
 Depends: R (>= 4.5), R (< 4.5.99)
@@ -1922,26 +1904,6 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (> 1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs (>= 0.6.0), withr (>= 2.5.0)
 Enhances: sp
 
-Package: systemfonts
-Version: 1.3.5
-Depends: R (>= 3.2.0), R (>= 4.5), R (< 4.5.99)
-Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown, svglite, testthat (>= 3.2.0)
-License: MIT + file LICENSE
-File: systemfonts_1.3.5_b4_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/systemfonts/releases/download/1.3.5/systemfonts_1.3.5_b4_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-03 17:29:35 UTC; unix
-Filesize: 3469334
-SHA256: 76e79787d33d2845a88df326cfb16849918574db3f6a1c84821e6e6afc340717
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
-SystemRequirements: fontconfig, freetype2
-LinkingTo: cpp11 (>= 0.2.1)
-
 Package: S7
 Version: 1.0.1
 Depends: R (>= 4.2.0), R (>= 4.5), R (< 4.5.99)
@@ -1998,3 +1960,41 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: systemfonts (>= 1.3.3), textshaping (>= 1.0.5.9000)
 SystemRequirements: freetype2, libpng, libtiff, libjpeg, libwebp, libwebpmux
 LinkingTo: systemfonts, textshaping
+
+Package: vctrs
+Version: 0.7.4
+Depends: R (>= 4.0.0), R (>= 4.5), R (< 4.5.99)
+Suggests: bit64, covr, crayon, dplyr (>= 0.8.5), generics, knitr, pillar (>= 1.4.4), pkgdown (>= 2.0.1), rmarkdown, testthat (>= 3.0.0), tibble (>= 3.1.3), waldo (>= 0.2.0), withr, xml2, zeallot
+License: MIT + file LICENSE
+File: vctrs_0.7.4_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/vctrs/releases/download/0.7.4/vctrs_0.7.4_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-11 07:46:12 UTC; unix
+Filesize: 3249695
+SHA256: d368612dc2d545a9235a654396cf04facfd27452eec485a34437d01bcb6837c8
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.3.0)
+
+Package: systemfonts
+Version: 1.3.6
+Depends: R (>= 3.2.0), R (>= 4.5), R (< 4.5.99)
+Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown, svglite, testthat (>= 3.3.0), withr
+License: MIT + file LICENSE
+File: systemfonts_1.3.6_b5_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/systemfonts/releases/download/1.3.6/systemfonts_1.3.6_b5_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-11 07:46:19 UTC; unix
+Filesize: 3473061
+SHA256: f5f45067889f8eb39c4f93150056677c96d5157fcd78e894c2741da3c74b3436
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
+SystemRequirements: fontconfig, freetype2
+LinkingTo: cpp11 (>= 0.2.1)
