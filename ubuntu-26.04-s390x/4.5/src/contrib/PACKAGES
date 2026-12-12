@@ -1768,24 +1768,6 @@ Imports: lifecycle, stats, stringi, systemfonts (>= 1.3.3), utils
 SystemRequirements: freetype2, harfbuzz, fribidi
 LinkingTo: cpp11 (>= 0.2.1), systemfonts (>= 1.3.3)
 
-Package: curl
-Version: 8.2.0
-Depends: R (>= 3.0.0), R (>= 4.5), R (< 4.5.99)
-Suggests: spelling, testthat (>= 1.0.0), knitr, jsonlite, later, rmarkdown, httpuv (>= 1.4.4), webutils
-License: MIT + file LICENSE
-File: curl_8.2.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/curl/releases/download/8.2.0/curl_8.2.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-11-24 02:29:20 UTC; unix
-Filesize: 884854
-SHA256: 0112dbaa88fc00a8b65d9e8a77e385960a9703519abe84d2838c1d6d0daf1ece
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: libcurl (>= 7.73): libcurl-devel (rpm) or libcurl4-openssl-dev (deb)
-
 Package: tinytex
 Version: 0.62
 Depends: R (>= 4.5), R (< 4.5.99)
@@ -1998,3 +1980,21 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
 SystemRequirements: fontconfig, freetype2
 LinkingTo: cpp11 (>= 0.2.1)
+
+Package: curl
+Version: 8.3.0
+Depends: R (>= 3.0.0), R (>= 4.5), R (< 4.5.99)
+Suggests: spelling, testthat (>= 1.0.0), knitr, jsonlite, later, rmarkdown, httpuv (>= 1.4.4), webutils
+License: MIT + file LICENSE
+File: curl_8.3.0_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/curl/releases/download/8.3.0/curl_8.3.0_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-12 07:54:07 UTC; unix
+Filesize: 888004
+SHA256: b1897aeb54c66cc902ddee8a49c04543e5106c88d678dd5ac1b1663ee02727c3
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: libcurl (>= 7.73): libcurl-devel (rpm) or libcurl4-openssl-dev (deb)
