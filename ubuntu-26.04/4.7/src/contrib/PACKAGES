@@ -3890,26 +3890,6 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: CMake (>= 3.5)
 
-Package: rstan
-Version: 2.32.7
-Depends: R (>= 3.4.0), StanHeaders (>= 2.32.0), R (>= 4.7), R (< 4.7.99)
-Imports: methods, stats4, inline (>= 0.3.19), gridExtra (>= 2.3), Rcpp (>= 1.0.7), RcppParallel (>= 5.1.4), loo (>= 2.4.1), pkgbuild (>= 1.2.0), QuickJSR, ggplot2 (>= 3.3.5)
-Suggests: testthat (>= 3.0.4), parallel, KernSmooth, shinystan, bayesplot, rmarkdown, rstantools, rstudioapi, Matrix, knitr, coda, V8
-License: GPL (>= 3)
-File: rstan_2.32.7_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/rstan/releases/download/2.32.7/rstan_2.32.7_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 13:55:09 UTC; unix
-Filesize: 18220198
-SHA256: 557122dc87153bde3fbfc14348ed094e51a34c39d922ac963edd3f7970f9fac5
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: GNU make, pandoc
-LinkingTo: Rcpp (>= 1.0.7), RcppEigen (>= 0.3.4.0.0), BH (>= 1.75.0-0), StanHeaders (>= 2.32.0), RcppParallel (>= 5.1.4)
-
 Package: rstanarm
 Version: 2.32.2
 Depends: R (>= 3.4.0), Rcpp (>= 0.12.0), methods, R (>= 4.7), R (< 4.7.99)
@@ -5065,3 +5045,23 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: libcurl (>= 7.73): libcurl-devel (rpm) or libcurl4-openssl-dev (deb)
+
+Package: rstan
+Version: 2.39.1
+Depends: R (>= 3.4.0), StanHeaders (>= 2.39.0), R (>= 4.7), R (< 4.7.99)
+Imports: methods, stats4, inline (>= 0.3.19), gridExtra (>= 2.3), Rcpp (>= 1.0.7), RcppParallel (>= 5.1.4), loo (>= 2.4.1), pkgbuild (>= 1.2.0), QuickJSR, ggplot2 (>= 3.3.5)
+Suggests: testthat (>= 3.0.4), parallel, KernSmooth, shinystan, bayesplot, rmarkdown, rstantools, rstudioapi, Matrix, knitr, coda, V8
+License: GPL (>= 3)
+File: rstan_2.39.1_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/rstan/releases/download/2.39.1/rstan_2.39.1_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-14 07:05:18 UTC; unix
+Filesize: 17714997
+SHA256: c6f5f3260c841a95d82459eb42b3b654bc34e2d5f986514470eefc536cc25fa2
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: GNU make, pandoc
+LinkingTo: Rcpp (>= 1.0.7), RcppEigen (>= 0.3.3.9.3), BH (>= 1.75.0-0), StanHeaders (>= 2.39.0), RcppParallel (>= 5.1.4)
