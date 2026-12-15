@@ -1755,26 +1755,6 @@ Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: units
-Version: 1.0-1
-Depends: R (>= 3.5.0), R (>= 4.7), R (< 4.7.99)
-Imports: Rcpp
-Suggests: NISTunits, measurements, xml2, magrittr, pillar (>= 1.3.0), dplyr (>= 1.0.0), vctrs (>= 0.3.1), ggplot2 (> 3.2.1), testthat (>= 3.0.0), vdiffr, knitr, rvest, rmarkdown
-License: GPL-2
-File: units_1.0-1_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/units/releases/download/1.0-1/units_1.0-1_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-03-30 18:17:44 UTC; unix
-Filesize: 1283246
-SHA256: ec85fd2cb21ab3e5111e549cb9aaf049906c5f4f8b2a19a464b71c9b3977abb3
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: udunits-2
-LinkingTo: Rcpp (>= 1.1.0)
-
 Package: wk
 Version: 0.9.5
 Depends: R (>= 2.10), R (>= 4.7), R (< 4.7.99)
@@ -1837,20 +1817,6 @@ DownloadURL: https://github.com/cran/assertthat/releases/download/0.2.1/assertth
 Built: R 4.7.0; ; 2026-03-30 18:14:42 UTC; unix
 Filesize: 62729
 SHA256: 2ca091076e69c728c4cadde71ad2afe27fe87455521cd49267a28bb6f46f142e
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
-Package: BH
-Version: 1.90.0-1
-Depends: R (>= 4.7), R (< 4.7.99)
-License: BSL-1.0
-File: BH_1.90.0-1_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/BH/releases/download/1.90.0-1/BH_1.90.0-1_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-Built: R 4.7.0; ; 2026-03-30 18:15:02 UTC; unix
-Filesize: 13980082
-SHA256: 17c953559f47da20ec24a4bd12d5b86f646d5504336e9f40611eb6c76e59a7e3
 RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
@@ -2258,23 +2224,6 @@ Arch: amd64
 Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-03-30 18:15:50 UTC; unix
 Filesize: 400262
 SHA256: d64c9311631819e9f5471a4f1e7140b35b3915e728a625514912229fb43041a8
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-fedora-44
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
-Package: matrixStats
-Version: 1.5.0
-Depends: R (>= 3.4.0), R (>= 4.7), R (< 4.7.99)
-Suggests: utils, base64enc, ggplot2, knitr, markdown, microbenchmark, R.devices, R.rsp
-License: Artistic-2.0
-File: matrixStats_1.5.0_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-DownloadURL: https://github.com/cran/matrixStats/releases/download/1.5.0/matrixStats_1.5.0_b1_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-03-30 18:15:51 UTC; unix
-Filesize: 821974
-SHA256: 1884237dc432fbab6f66be5cca22345734d2d2c0786b89a534f6335211f67019
 RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-fedora-44
 GraphicsAPIVersion: 17
@@ -5121,3 +5070,54 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: GNU make, pandoc
 LinkingTo: Rcpp (>= 1.0.7), RcppEigen (>= 0.3.3.9.3), BH (>= 1.75.0-0), StanHeaders (>= 2.39.0), RcppParallel (>= 5.1.4)
+
+Package: units
+Version: 1.1-0
+Depends: R (>= 3.5.0), R (>= 4.7), R (< 4.7.99)
+Imports: Rcpp
+Suggests: NISTunits, measurements, xml2, magrittr, pillar (>= 1.3.0), dplyr (>= 1.0.0), vctrs (>= 0.3.1), ggplot2 (> 3.2.1), testthat (>= 3.0.0), vdiffr, knitr, rvest, rmarkdown
+License: GPL-2
+File: units_1.1-0_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/units/releases/download/1.1-0/units_1.1-0_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-15 03:52:50 UTC; unix
+Filesize: 620873
+SHA256: 0e8d6c7c07cffd91ca52113458afa755e2aea22f592eccf598fd1da4f0482685
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: udunits-2
+LinkingTo: Rcpp (>= 1.1.0)
+
+Package: BH
+Version: 1.93.0-1
+Depends: R (>= 4.7), R (< 4.7.99)
+License: BSL-1.0
+File: BH_1.93.0-1_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/BH/releases/download/1.93.0-1/BH_1.93.0-1_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+Built: R 4.7.0; ; 2026-12-15 03:53:03 UTC; unix
+Filesize: 14892922
+SHA256: 5b4b7827c822214203ac5ce41596b1f776e3251ce38847c304a03314180dd1f5
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: matrixStats
+Version: 1.6.0
+Depends: R (>= 3.4.0), R (>= 4.7), R (< 4.7.99)
+Suggests: utils, base64enc, ggplot2, knitr, markdown, microbenchmark, R.devices, R.rsp
+License: Artistic-2.0
+File: matrixStats_1.6.0_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+DownloadURL: https://github.com/cran/matrixStats/releases/download/1.6.0/matrixStats_1.6.0_b2_R4.7_x86_64-pc-linux-gnu-fedora-44.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-15 03:52:47 UTC; unix
+Filesize: 591652
+SHA256: 5c79ee3fc0db502191c13a98e739047f0e32352bfcfa6c6ea02edf4d286090a2
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-fedora-44
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
