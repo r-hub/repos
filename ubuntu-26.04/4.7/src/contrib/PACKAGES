@@ -3753,24 +3753,6 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: GNU make
 
-Package: RcppParallel
-Version: 6.2.1
-Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
-Suggests: Rcpp, knitr, rmarkdown
-License: GPL (>= 3)
-File: RcppParallel_6.2.1_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/RcppParallel/releases/download/6.2.1/RcppParallel_6.2.1_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 13:27:17 UTC; unix
-Filesize: 3121271
-SHA256: 8dc97064c3220ff0deddb8a0490dd1b85621e4b239cfeb9f33e4d92605c61c72
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: CMake (>= 3.5)
-
 Package: rstanarm
 Version: 2.32.2
 Depends: R (>= 3.4.0), Rcpp (>= 0.12.0), methods, R (>= 4.7), R (< 4.7.99)
@@ -4284,26 +4266,6 @@ GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: freetype2, harfbuzz, fribidi
 LinkingTo: cpp11 (>= 0.2.1), systemfonts (>= 1.3.3)
-
-Package: terra
-Version: 1.9-60
-Depends: R (>= 3.5.0), methods, R (>= 4.7), R (< 4.7.99)
-Imports: Rcpp (>= 1.0-10), stats
-Suggests: parallel, tinytest, ncdf4, sf (>= 0.9-8), igraph, deldir, XML, leaflet (>= 2.2.1), htmlwidgets, future, future.apply
-License: GPL (>= 3)
-File: terra_1.9-60_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/terra/releases/download/1.9-60/terra_1.9-60_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-11-20 23:07:42 UTC; unix
-Filesize: 42519695
-SHA256: dd5ad96dde48abab42099a66dec051a92f42dcfdb018277bbe899b51d040f4ef
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: C++17, GDAL (>= 2.2.3), GEOS (>= 3.4.0), PROJ (>= 4.9.3), TBB, sqlite3
-LinkingTo: Rcpp
 
 Package: bayesplot
 Version: 1.17.0
@@ -5136,3 +5098,41 @@ RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: RcppParallel
+Version: 6.2.2
+Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
+Suggests: Rcpp, knitr, rmarkdown
+License: GPL (>= 3)
+File: RcppParallel_6.2.2_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/RcppParallel/releases/download/6.2.2/RcppParallel_6.2.2_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-16 08:06:42 UTC; unix
+Filesize: 3123647
+SHA256: 1393f2a6d9f7e42247975feab2a6ef8e82a178836cced3c4d9a88670886a0fc3
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: CMake (>= 3.5)
+
+Package: terra
+Version: 1.9-62
+Depends: R (>= 3.5.0), methods, R (>= 4.7), R (< 4.7.99)
+Imports: Rcpp (>= 1.0-10), stats
+Suggests: parallel, tinytest, ncdf4, sf (>= 0.9-8), igraph, deldir, XML, leaflet (>= 2.2.1), htmlwidgets, future, future.apply
+License: GPL (>= 3)
+File: terra_1.9-62_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/terra/releases/download/1.9-62/terra_1.9-62_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-16 08:06:44 UTC; unix
+Filesize: 42909468
+SHA256: 7e391bfd0135f6aa0c91873aca6f86c7c31fdaf55fa0e88555a61ddb582219fb
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: C++17, GDAL (>= 2.2.3), GEOS (>= 3.4.0), PROJ (>= 4.9.3), TBB, sqlite3
+LinkingTo: Rcpp
