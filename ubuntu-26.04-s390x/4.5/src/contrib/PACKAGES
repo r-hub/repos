@@ -1747,26 +1747,6 @@ Platform: s390x-ibm-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: haven
-Version: 2.6.0
-Depends: R (>= 3.6), R (>= 4.5), R (< 4.5.99)
-Suggests: covr, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>= 3.0.0), utf8
-License: MIT + file LICENSE
-File: haven_2.6.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/haven/releases/download/2.6.0/haven_2.6.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-03 17:29:25 UTC; unix
-Filesize: 1658476
-SHA256: 3065e6fde6e0babd400c0be996eb30d56a47a38f4776380f68f4596418e82763
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, rlang (>= 1.2.0), S7 (>= 1.0.0), tibble, tidyselect, vctrs (>= 0.3.0)
-SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
-LinkingTo: cli, cpp11
-
 Package: ggplot2
 Version: 4.0.5
 Depends: R (>= 4.1), R (>= 4.5), R (< 4.5.99)
@@ -2069,3 +2049,23 @@ RVersion: 4.5
 Platform: s390x-ibm-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: haven
+Version: 2.6.1
+Depends: R (>= 3.6), R (>= 4.5), R (< 4.5.99)
+Suggests: covr, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>= 3.0.0), utf8, withr
+License: MIT + file LICENSE
+File: haven_2.6.1_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/haven/releases/download/2.6.1/haven_2.6.1_b3_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-19 19:15:50 UTC; unix
+Filesize: 1682135
+SHA256: cd5d87b28406f9e36b3c6e48260425bae87097279757f97d2921802615690479
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, rlang (>= 1.2.0), S7 (>= 1.0.0), tibble, tidyselect, vctrs (>= 0.3.0)
+SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
+LinkingTo: cli, cpp11
