@@ -558,23 +558,6 @@ Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: jsonlite
-Version: 2.0.0
-Depends: methods, R (>= 4.7), R (< 4.7.99)
-Suggests: httr, vctrs, testthat, knitr, rmarkdown, R.rsp, sf
-License: MIT + file LICENSE
-File: jsonlite_2.0.0_b1_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/jsonlite/releases/download/2.0.0/jsonlite_2.0.0_b1_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: arm64
-Built: R 4.7.0; aarch64-unknown-linux-gnu; 2026-10-19 21:46:39 UTC; unix
-Filesize: 1168702
-SHA256: 5a82c484e676e22e912c7dd1c4a44156366fff5c37aa55eff70b31dc42ff6683
-RVersion: 4.7
-Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: knitr
 Version: 1.52
 Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
@@ -926,24 +909,6 @@ Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Enhances: winch
-
-Package: rmarkdown
-Version: 2.32
-Depends: R (>= 3.0), R (>= 4.7), R (< 4.7.99)
-Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
-        2.1.19)
-Suggests: digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex (>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>= 3.0.3), tibble, vctrs, cleanrmd, withr (>= 2.4.2), xml2
-License: MIT + file LICENSE
-File: rmarkdown_2.32_b1_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/rmarkdown/releases/download/2.32/rmarkdown_2.32_b1_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.7.0; ; 2026-10-19 22:02:04 UTC; unix
-Filesize: 2641610
-SHA256: c5b27fe7bec9ec9842507a7bcb32a9ae11b43837a5149755cdcde1e0dc23dc8f
-RVersion: 4.7
-Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
 
 Package: rstudioapi
 Version: 0.19.0
@@ -5136,3 +5101,38 @@ Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: Quarto command line tools (https://github.com/quarto-dev/quarto-cli).
+
+Package: jsonlite
+Version: 2.1.0
+Depends: methods, R (>= 4.7), R (< 4.7.99)
+Suggests: vctrs, testthat, knitr, rmarkdown, sf
+License: MIT + file LICENSE
+File: jsonlite_2.1.0_b2_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/jsonlite/releases/download/2.1.0/jsonlite_2.1.0_b2_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: arm64
+Built: R 4.7.0; aarch64-unknown-linux-gnu; 2026-12-22 22:32:45 UTC; unix
+Filesize: 877142
+SHA256: 60b0f875645e24b92b306f9c15cf838057842efc8461a253359d4ac0396927d8
+RVersion: 4.7
+Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: rmarkdown
+Version: 2.33
+Depends: R (>= 3.0), R (>= 4.7), R (< 4.7.99)
+Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
+        2.1.19)
+Suggests: digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex (>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>= 3.0.3), tibble, vctrs, cleanrmd, withr (>= 2.4.2), xml2
+License: MIT + file LICENSE
+File: rmarkdown_2.33_b2_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/rmarkdown/releases/download/2.33/rmarkdown_2.33_b2_R4.7_aarch64-unknown-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.7.0; ; 2026-12-22 22:32:48 UTC; unix
+Filesize: 2647109
+SHA256: b3aeae8072d2be39ef6faf177729bd18c6b1565f86510d4c6d96cbc4af6790b6
+RVersion: 4.7
+Platform: aarch64-unknown-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
