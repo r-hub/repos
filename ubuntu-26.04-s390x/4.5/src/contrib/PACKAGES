@@ -644,23 +644,6 @@ GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: htmltools
 
-Package: jsonlite
-Version: 2.0.0
-Depends: methods, R (>= 4.5), R (< 4.5.99)
-Suggests: httr, vctrs, testthat, knitr, rmarkdown, R.rsp, sf
-License: MIT + file LICENSE
-File: jsonlite_2.0.0_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/jsonlite/releases/download/2.0.0/jsonlite_2.0.0_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: s390x
-Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-10-19 14:01:15 UTC; unix
-Filesize: 1167548
-SHA256: 2ff83d775506e694b9e2ffcbb735f7dd57b757cb930e664710973d6694031fc8
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: knitr
 Version: 1.52
 Depends: R (>= 3.6.0), R (>= 4.5), R (< 4.5.99)
@@ -977,24 +960,6 @@ GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: callr (>= 3.6.0), cli (>= 3.2.0), clipr (>= 0.4.0), fs, glue, knitr (>= 1.23), lifecycle, rlang (>= 1.0.0), rmarkdown, rstudioapi, utils, withr (>= 2.3.0)
 SystemRequirements: pandoc (>= 2.0) - https://pandoc.org/
-
-Package: rmarkdown
-Version: 2.32
-Depends: R (>= 3.0), R (>= 4.5), R (< 4.5.99)
-Suggests: digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex (>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>= 3.0.3), tibble, vctrs, cleanrmd, withr (>= 2.4.2), xml2
-License: MIT + file LICENSE
-File: rmarkdown_2.32_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/rmarkdown/releases/download/2.32/rmarkdown_2.32_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.5.2; ; 2026-10-19 14:54:08 UTC; unix
-Filesize: 2619715
-SHA256: 7d561ab5c5f2d0e9a7679b17249548f849da7a286cb93f8a148335aba232cda6
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
-        2.1.19)
-SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
 
 Package: rstudioapi
 Version: 0.19.0
@@ -2069,3 +2034,38 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods, rlang (>= 1.2.0), S7 (>= 1.0.0), tibble, tidyselect, vctrs (>= 0.3.0)
 SystemRequirements: GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)
 LinkingTo: cli, cpp11
+
+Package: jsonlite
+Version: 2.1.0
+Depends: methods, R (>= 4.5), R (< 4.5.99)
+Suggests: vctrs, testthat, knitr, rmarkdown, sf
+License: MIT + file LICENSE
+File: jsonlite_2.1.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/jsonlite/releases/download/2.1.0/jsonlite_2.1.0_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: s390x
+Built: R 4.5.2; s390x-ibm-linux-gnu; 2026-12-22 21:09:46 UTC; unix
+Filesize: 873331
+SHA256: 1dcf212dccf1f7ade8da2db9248c1408ddd969afb2a3291e6a71b2ba3824b9c2
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: rmarkdown
+Version: 2.33
+Depends: R (>= 3.0), R (>= 4.5), R (< 4.5.99)
+Suggests: digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex (>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>= 3.0.3), tibble, vctrs, cleanrmd, withr (>= 2.4.2), xml2
+License: MIT + file LICENSE
+File: rmarkdown_2.33_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/rmarkdown/releases/download/2.33/rmarkdown_2.33_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.5.2; ; 2026-12-22 21:11:14 UTC; unix
+Filesize: 2635973
+SHA256: cdfd2eb7da8a4c5339edc37dbabf1eaf33f8e86c6d8f0bf5bcbf11b216bf172c
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
+        2.1.19)
+SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
