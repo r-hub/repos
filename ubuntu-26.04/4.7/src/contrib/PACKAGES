@@ -558,23 +558,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: jsonlite
-Version: 2.0.0
-Depends: methods, R (>= 4.7), R (< 4.7.99)
-Suggests: httr, vctrs, testthat, knitr, rmarkdown, R.rsp, sf
-License: MIT + file LICENSE
-File: jsonlite_2.0.0_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/jsonlite/releases/download/2.0.0/jsonlite_2.0.0_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 13:19:14 UTC; unix
-Filesize: 1172890
-SHA256: 18d103ccfe4e095002d12bf94631d2a028341a78c21d1258cd5faba1ed62552f
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
 Package: knitr
 Version: 1.52
 Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
@@ -926,24 +909,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Enhances: winch
-
-Package: rmarkdown
-Version: 2.32
-Depends: R (>= 3.0), R (>= 4.7), R (< 4.7.99)
-Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
-        2.1.19)
-Suggests: digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex (>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>= 3.0.3), tibble, vctrs, cleanrmd, withr (>= 2.4.2), xml2
-License: MIT + file LICENSE
-File: rmarkdown_2.32_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/rmarkdown/releases/download/2.32/rmarkdown_2.32_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.7.0; ; 2026-10-19 13:47:07 UTC; unix
-Filesize: 2641557
-SHA256: 4a272f99033ae98b5f470f4129ae06016c10a3778e2186977a6b08be82e7f5d4
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
 
 Package: rstudioapi
 Version: 0.19.0
@@ -5136,3 +5101,38 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: Quarto command line tools (https://github.com/quarto-dev/quarto-cli).
+
+Package: jsonlite
+Version: 2.1.0
+Depends: methods, R (>= 4.7), R (< 4.7.99)
+Suggests: vctrs, testthat, knitr, rmarkdown, sf
+License: MIT + file LICENSE
+File: jsonlite_2.1.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/jsonlite/releases/download/2.1.0/jsonlite_2.1.0_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-22 22:00:19 UTC; unix
+Filesize: 881245
+SHA256: 0e7f7cc79c45d32701dc6dfbcf73c6f253fa3bbc3256b12484e9fcc0883f4b70
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+
+Package: rmarkdown
+Version: 2.33
+Depends: R (>= 3.0), R (>= 4.7), R (< 4.7.99)
+Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
+        2.1.19)
+Suggests: digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex (>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>= 3.0.3), tibble, vctrs, cleanrmd, withr (>= 2.4.2), xml2
+License: MIT + file LICENSE
+File: rmarkdown_2.33_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/rmarkdown/releases/download/2.33/rmarkdown_2.33_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.7.0; ; 2026-12-22 22:00:22 UTC; unix
+Filesize: 2646898
+SHA256: 966d1c6b96e226c80e6547876c6f2e4335d7f84192097fa614d97db02b87355a
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
