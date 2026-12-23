@@ -644,24 +644,6 @@ GraphicsAPIVersion: 16
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: htmltools
 
-Package: knitr
-Version: 1.52
-Depends: R (>= 3.6.0), R (>= 4.5), R (< 4.5.99)
-Suggests: bslib, DBI (>= 0.4-1), digest, formatR, gifski, gridSVG, htmlwidgets (>= 0.7), jpeg, JuliaCall (>= 0.11.1), magick, litedown (>= 0.10), otel, otelsdk, png, ragg (>= 1.5.0), reticulate (>=
-        1.4), rgl (>= 0.95.1201), rlang, rmarkdown, sass, showtext, styler (>= 1.2.0), targets (>= 0.6.0), testit, tibble, tikzDevice (>= 0.10), tinytex (>= 0.56), webshot, rstudioapi, svglite
-License: GPL
-File: knitr_1.52_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/knitr/releases/download/1.52/knitr_1.52_b1_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.5.2; ; 2026-10-19 14:50:59 UTC; unix
-Filesize: 1065293
-SHA256: 9d770b3eab6e2d90ef9f0a2d6bdd2cc9b4d618c2149019f156af752f4928785f
-RVersion: 4.5
-Platform: s390x-ibm-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 16
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-Imports: evaluate (>= 0.15), highr (>= 0.11), methods, tools, xfun (>= 0.52), yaml (>= 2.1.19)
-SystemRequirements: Package vignettes based on R Markdown v2 or reStructuredText require Pandoc (http://pandoc.org). The function rst2pdf() requires rst2pdf (https://github.com/rst2pdf/rst2pdf).
-
 Package: labeling
 Version: 0.4.3
 Depends: R (>= 4.5), R (< 4.5.99)
@@ -2069,3 +2051,22 @@ InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>= 0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>= 1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>= 0.36), yaml (>=
         2.1.19)
 SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
+
+Package: knitr
+Version: 1.53
+Depends: R (>= 3.6.0), R (>= 4.5), R (< 4.5.99)
+Suggests: bslib, DBI (>= 0.4-1), digest, formatR, gifski, gridSVG, htmlwidgets (>= 0.7), jpeg, JuliaCall (>= 0.11.1), magick, litedown (>= 0.10), mirai, otel, otelsdk, png, ragg (>= 1.5.0),
+        reticulate (>= 1.4), RSQLite, rgl (>= 0.95.1201), rlang, rmarkdown, sass, showtext, styler (>= 1.2.0), targets (>= 0.6.0), testit, tibble, tikzDevice (>= 0.10), tinytex (>= 0.56), webshot,
+        rstudioapi, svglite
+License: GPL
+File: knitr_1.53_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/knitr/releases/download/1.53/knitr_1.53_b2_R4.5_s390x-ibm-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.5.2; ; 2026-12-23 20:56:32 UTC; unix
+Filesize: 1132527
+SHA256: 9ddc07f97bab1b488eba2b3a40bd5f14702b2d5bc8e3f3d0ea52839d28c1b88e
+RVersion: 4.5
+Platform: s390x-ibm-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 16
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+Imports: evaluate (>= 1.0.0), highr (>= 0.11), methods, tools, xfun (>= 0.52), yaml (>= 2.1.19)
+SystemRequirements: Package vignettes based on R Markdown v2 or reStructuredText require Pandoc (https://pandoc.org). The function rst2pdf() requires rst2pdf (https://github.com/rst2pdf/rst2pdf).
