@@ -558,24 +558,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: knitr
-Version: 1.52
-Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
-Imports: evaluate (>= 0.15), highr (>= 0.11), methods, tools, xfun (>= 0.52), yaml (>= 2.1.19)
-Suggests: bslib, DBI (>= 0.4-1), digest, formatR, gifski, gridSVG, htmlwidgets (>= 0.7), jpeg, JuliaCall (>= 0.11.1), magick, litedown (>= 0.10), otel, otelsdk, png, ragg (>= 1.5.0), reticulate (>=
-        1.4), rgl (>= 0.95.1201), rlang, rmarkdown, sass, showtext, styler (>= 1.2.0), targets (>= 0.6.0), testit, tibble, tikzDevice (>= 0.10), tinytex (>= 0.56), webshot, rstudioapi, svglite
-License: GPL
-File: knitr_1.52_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/knitr/releases/download/1.52/knitr_1.52_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-Built: R 4.7.0; ; 2026-10-19 13:32:36 UTC; unix
-Filesize: 1079247
-SHA256: 4c4d616d8e6f137093e2433326a6ae70831eff4e225d79a6dc051652c8a2a0a1
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: Package vignettes based on R Markdown v2 or reStructuredText require Pandoc (http://pandoc.org). The function rst2pdf() requires rst2pdf (https://github.com/rst2pdf/rst2pdf).
-
 Package: later
 Version: 1.4.8
 Depends: R (>= 3.5), R (>= 4.7), R (< 4.7.99)
@@ -1439,25 +1421,6 @@ RVersion: 4.7
 Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-
-Package: GauPro
-Version: 0.2.17
-Depends: mixopt (> 0.1.0), numDeriv, rmarkdown, tidyr, R (>= 4.7), R (< 4.7.99)
-Imports: ggplot2, Rcpp, R6, lbfgs
-Suggests: ContourFunctions, dplyr, ggrepel, gridExtra, knitr, lhs, MASS, microbenchmark, rlang, splitfngr, testthat, testthatmulti
-License: GPL-3
-File: GauPro_0.2.17_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/GauPro/releases/download/0.2.17/GauPro_0.2.17_b1_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-10-19 13:50:24 UTC; unix
-Filesize: 6416638
-SHA256: dbcb21236d5827343dbfdc10df67f8171f81f1c7a2d8b4011ef016c8e41969b8
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-LinkingTo: Rcpp, RcppArmadillo
 
 Package: generics
 Version: 0.1.4
@@ -4924,26 +4887,6 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 
-Package: units
-Version: 1.1-1
-Depends: R (>= 3.5.0), R (>= 4.7), R (< 4.7.99)
-Imports: Rcpp
-Suggests: NISTunits, measurements, xml2, magrittr, pillar (>= 1.3.0), dplyr (>= 1.0.0), vctrs (>= 0.3.1), ggplot2 (> 3.2.1), testthat (>= 3.0.0), vdiffr, knitr, rvest, rmarkdown
-License: GPL-2
-File: units_1.1-1_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-DownloadURL: https://github.com/cran/units/releases/download/1.1-1/units_1.1-1_b3_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
-OS: linux
-Arch: amd64
-Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-16 23:29:10 UTC; unix
-Filesize: 2143211
-SHA256: a7ab6517ed87c797a9f02cd188603b4dbca5da392dd9a1d83d26623d350d78f9
-RVersion: 4.7
-Platform: x86_64-pc-linux-gnu-ubuntu-26.04
-GraphicsAPIVersion: 17
-InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
-SystemRequirements: udunits-2
-LinkingTo: Rcpp (>= 1.1.0)
-
 Package: globals
 Version: 0.21.0
 Depends: R (>= 3.1.2), R (>= 4.7), R (< 4.7.99)
@@ -5136,3 +5079,61 @@ Platform: x86_64-pc-linux-gnu-ubuntu-26.04
 GraphicsAPIVersion: 17
 InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
 SystemRequirements: pandoc (>= 2.8) - http://pandoc.org
+
+Package: knitr
+Version: 1.53
+Depends: R (>= 3.6.0), R (>= 4.7), R (< 4.7.99)
+Imports: evaluate (>= 1.0.0), highr (>= 0.11), methods, tools, xfun (>= 0.52), yaml (>= 2.1.19)
+Suggests: bslib, DBI (>= 0.4-1), digest, formatR, gifski, gridSVG, htmlwidgets (>= 0.7), jpeg, JuliaCall (>= 0.11.1), magick, litedown (>= 0.10), mirai, otel, otelsdk, png, ragg (>= 1.5.0),
+        reticulate (>= 1.4), RSQLite, rgl (>= 0.95.1201), rlang, rmarkdown, sass, showtext, styler (>= 1.2.0), targets (>= 0.6.0), testit, tibble, tikzDevice (>= 0.10), tinytex (>= 0.56), webshot,
+        rstudioapi, svglite
+License: GPL
+File: knitr_1.53_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/knitr/releases/download/1.53/knitr_1.53_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+Built: R 4.7.0; ; 2026-12-23 21:58:39 UTC; unix
+Filesize: 1144951
+SHA256: 1ee6f0c413ae947f030270a9d0d173a1dd9faa9a53eab6e36a0e7d820d4a87ec
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: Package vignettes based on R Markdown v2 or reStructuredText require Pandoc (https://pandoc.org). The function rst2pdf() requires rst2pdf (https://github.com/rst2pdf/rst2pdf).
+
+Package: GauPro
+Version: 0.2.18
+Depends: mixopt (> 0.1.0), numDeriv, rmarkdown, tidyr, R (>= 4.7), R (< 4.7.99)
+Imports: ggplot2, Rcpp, R6, lbfgs
+Suggests: ContourFunctions, dplyr, ggrepel, gridExtra, knitr, lhs, MASS, microbenchmark, rlang, splitfngr, testthat, testthatmulti
+License: GPL-3
+File: GauPro_0.2.18_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/GauPro/releases/download/0.2.18/GauPro_0.2.18_b2_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-23 21:58:46 UTC; unix
+Filesize: 6457061
+SHA256: 29269288dace84001aada4038e3982b76cdc4f90b5bd6c431c5ebfa2fe1420bc
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+LinkingTo: Rcpp, RcppArmadillo
+
+Package: units
+Version: 1.1-2
+Depends: R (>= 3.5.0), R (>= 4.7), R (< 4.7.99)
+Imports: Rcpp
+Suggests: NISTunits, measurements, xml2, magrittr, pillar (>= 1.3.0), dplyr (>= 1.0.0), vctrs (>= 0.3.1), ggplot2 (> 3.2.1), testthat (>= 3.0.0), vdiffr, knitr, rvest, rmarkdown
+License: GPL-2
+File: units_1.1-2_b4_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+DownloadURL: https://github.com/cran/units/releases/download/1.1-2/units_1.1-2_b4_R4.7_x86_64-pc-linux-gnu-ubuntu-26.04.tar.gz
+OS: linux
+Arch: amd64
+Built: R 4.7.0; x86_64-pc-linux-gnu; 2026-12-23 21:58:44 UTC; unix
+Filesize: 2143524
+SHA256: ea161cc0d76a3442ca86d16461cf681d13dd66eeb358d1c472f2528a6028c866
+RVersion: 4.7
+Platform: x86_64-pc-linux-gnu-ubuntu-26.04
+GraphicsAPIVersion: 17
+InternalsId: 2fdf6c18-697a-4ba7-b8ef-11c0d92f1327
+SystemRequirements: udunits-2
+LinkingTo: Rcpp (>= 1.1.0)
